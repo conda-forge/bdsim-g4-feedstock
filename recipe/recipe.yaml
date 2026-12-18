@@ -56,14 +56,13 @@ requirements:
     # libexpat, which has no headers.
     - expat
     - hdf5
-    - qt-main
+    - qt6-main
     - libzlib
     - hepmc3
     - python
     - pybind11
     - pybind11-abi
   run:
-    - qt6-main
     - python
     - rpyc
     - pandas
