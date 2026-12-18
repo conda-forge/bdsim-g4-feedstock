@@ -32,8 +32,8 @@ pybind11_abi:
 - '12'
 python:
 - 3.11.* *_cpython
-qt_main:
-- '5.15'
+qt6_main:
+- '6.11'
 root_base:
 - 6.38.6
 root_cxx_standard:
